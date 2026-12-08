@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Detail Berita - BeritaKita</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+
+<header class="header">
+
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">▣</span>
+            Berita<span>Kita</span>
+        </a>
+
+        <button class="menu-toggle"
+                onclick="toggleMenu()">
+            ☰
+        </button>
+
+        <nav id="navMenu">
+
+            <a href="index.html">
+                Beranda
+            </a>
+
+            <a href="kategori.html">
+                Kategori
+            </a>
+
+            <a href="tentang.html">
+                Tentang Kami
+            </a>
+
+        </nav>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                placeholder="Cari berita..."
+                id="searchInput"
+                onkeyup="searchNews()"
+            >
+
+            <button onclick="searchNews()">
+                🔍
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<main>
+
+    <article class="article-page">
+
+        <div class="container">
+
+            <div id="articleContent">
+
+                <!-- Diisi otomatis menggunakan JavaScript -->
+
+            </div>
+
+        </div>
+
+    </article>
+
+</main>
+
+
+<footer>
+
+    <div class="container footer-content">
+
+        <div>
+
+            <h2>BeritaKita</h2>
+
+            <p>
+                Portal berita digital informatif
+                dan terpercaya.
+            </p>
+
+        </div>
+
+        <div>
+
+            <h3>Menu</h3>
+
+            <a href="index.html">
+                Beranda
+            </a>
+
+            <a href="kategori.html">
+                Kategori
+            </a>
+
+            <a href="tentang.html">
+                Tentang Kami
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 BeritaKita
+    </div>
+
+</footer>
+
+
+<script src="js/script.js"></script>
+
+</body>
+</html> 

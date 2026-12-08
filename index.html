@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeritaKita - Portal Berita</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">▣</span>
+            <span>Berita<span>Kita</span></span>
+        </a>
+
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+        <nav id="navMenu">
+            <a href="index.html" class="active">Beranda</a>
+            <a href="kategori.html">Kategori</a>
+            <a href="tentang.html">Tentang Kami</a>
+        </nav>
+
+        <div class="search-box">
+            <input 
+                type="text" 
+                id="searchInput"
+                placeholder="Cari berita..."
+                onkeyup="searchNews()"
+            >
+            <button onclick="searchNews()">🔍</button>
+        </div>
+
+    </div>
+</header>
+
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+    
+            <div class="hero-grid">
+    
+                <!-- BERITA UTAMA -->
+                <div class="hero-main">
+    
+                    <div class="hero-image">
+                        <img 
+                            src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80"
+                            alt="Berita utama"
+                        >
+    
+                        <span class="hero-badge">🔥 BERITA UTAMA</span>
+                    </div>
+    
+                    <div class="hero-content">
+    
+                        <span class="category teknologi">
+                            Teknologi
+                        </span>
+    
+                        <h1>
+                            <a href="artikel.html?id=1">
+                                Peran AI dalam Mengubah Dunia Pendidikan
+                            </a>
+                        </h1>
+    
+                        <p>
+                            Kecerdasan buatan semakin berkembang dan memberikan
+                            berbagai perubahan dalam dunia pendidikan.
+                        </p>
+    
+                        <div class="meta">
+                            12 November 2026 • 08:30 WIB
+                        </div>
+    
+                        <a href="artikel.html?id=1" class="read-more">
+                            Baca Selengkapnya →
+                        </a>
+    
+                    </div>
+                </div>
+    
+    
+                <!-- BERITA POPULER -->
+                <aside class="popular">
+    
+                    <div class="popular-header">
+                        <span>🔥</span>
+                        <h2>Berita Terpopuler</h2>
+                    </div>
+    
+                    <a href="artikel.html?id=1" class="popular-item">
+                        <div class="popular-number">01</div>
+    
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=300&q=80">
+    
+                        <div>
+                            <span>Teknologi</span>
+                            <h3>Perkembangan AI di Indonesia</h3>
+                        </div>
+                    </a>
+    
+                    <a href="artikel.html?id=4" class="popular-item">
+                        <div class="popular-number">02</div>
+    
+                        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=300&q=80">
+    
+                        <div>
+                            <span>Lingkungan</span>
+                            <h3>Menjaga Lingkungan di Era Modern</h3>
+                        </div>
+                    </a>
+    
+                    <a href="artikel.html?id=3" class="popular-item">
+                        <div class="popular-number">03</div>
+    
+                        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=300&q=80">
+    
+                        <div>
+                            <span>Olahraga</span>
+                            <h3>Persiapan Atlet Menuju Kompetisi</h3>
+                        </div>
+                    </a>
+    
+                    <a href="artikel.html?id=2" class="popular-item">
+                        <div class="popular-number">04</div>
+    
+                        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=300&q=80">
+    
+                        <div>
+                            <span>Pendidikan</span>
+                            <h3>Tips Belajar Efektif untuk Pelajar</h3>
+                        </div>
+                    </a>
+    
+                </aside>
+    
+            </div>
+        </div>
+    </section>
+
+
+    <!-- KATEGORI -->
+    <section class="categories-section">
+
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Berita Terbaru</h2>
+                <a href="kategori.html">Lihat Semua →</a>
+            </div>
+
+            <div class="category-menu">
+
+                <button onclick="filterNews('Semua')">
+                    Semua
+                </button>
+
+                <button onclick="filterNews('Teknologi')">
+                    Teknologi
+                </button>
+
+                <button onclick="filterNews('Pendidikan')">
+                    Pendidikan
+                </button>
+
+                <button onclick="filterNews('Olahraga')">
+                    Olahraga
+                </button>
+
+                <button onclick="filterNews('Lingkungan')">
+                    Lingkungan
+                </button>
+
+            </div>
+
+
+            <div id="newsContainer" class="news-grid">
+
+                <!-- Artikel 1 -->
+                <article class="news-card" data-category="Teknologi">
+
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80">
+
+                    <div class="news-body">
+
+                        <span class="category teknologi">
+                            Teknologi
+                        </span>
+
+                        <h3>
+                            <a href="artikel.html?id=1">
+                                Teknologi AI Semakin Berkembang
+                            </a>
+                        </h3>
+
+                        <p>
+                            Perkembangan teknologi kecerdasan buatan
+                            semakin memberikan dampak dalam kehidupan.
+                        </p>
+
+                        <small>
+                            12 November 2026
+                        </small>
+
+                        <a href="artikel.html?id=1">
+                            Baca berita →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Artikel 2 -->
+                <article class="news-card" data-category="Pendidikan">
+
+                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80">
+
+                    <div class="news-body">
+
+                        <span class="category pendidikan">
+                            Pendidikan
+                        </span>
+
+                        <h3>
+                            <a href="artikel.html?id=2">
+                                Cara Belajar Efektif di Era Digital
+                            </a>
+                        </h3>
+
+                        <p>
+                            Pelajar dapat memanfaatkan teknologi
+                            untuk meningkatkan kualitas belajar.
+                        </p>
+
+                        <small>
+                            11 November 2026
+                        </small>
+
+                        <a href="artikel.html?id=2">
+                            Baca berita →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Artikel 3 -->
+                <article class="news-card" data-category="Olahraga">
+
+                    <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80">
+
+                    <div class="news-body">
+
+                        <span class="category olahraga">
+                            Olahraga
+                        </span>
+
+                        <h3>
+                            <a href="artikel.html?id=3">
+                                Generasi Muda Semakin Aktif Berolahraga
+                            </a>
+                        </h3>
+
+                        <p>
+                            Aktivitas olahraga menjadi bagian penting
+                            untuk menjaga kebugaran generasi muda.
+                        </p>
+
+                        <small>
+                            10 November 2026
+                        </small>
+
+                        <a href="artikel.html?id=3">
+                            Baca berita →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Artikel 4 -->
+                <article class="news-card" data-category="Lingkungan">
+
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80">
+
+                    <div class="news-body">
+
+                        <span class="category lingkungan">
+                            Lingkungan
+                        </span>
+
+                        <h3>
+                            <a href="artikel.html?id=4">
+                                Pentingnya Menjaga Lingkungan
+                            </a>
+                        </h3>
+
+                        <p>
+                            Menjaga lingkungan dapat dimulai dari
+                            kebiasaan kecil dalam kehidupan sehari-hari.
+                        </p>
+
+                        <small>
+                            9 November 2026
+                        </small>
+
+                        <a href="artikel.html?id=4">
+                            Baca berita →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Artikel 5 -->
+                <article class="news-card" data-category="Teknologi">
+
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80">
+
+                    <div class="news-body">
+
+                        <span class="category teknologi">
+                            Teknologi
+                        </span>
+
+                        <h3>
+                            <a href="artikel.html?id=5">
+                                Perkembangan Teknologi Masa Depan
+                            </a>
+                        </h3>
+
+                        <p>
+                            Inovasi teknologi terus berkembang dan
+                            menghadirkan berbagai peluang baru.
+                        </p>
+
+                        <small>
+                            8 November 2026
+                        </small>
+
+                        <a href="artikel.html?id=5">
+                            Baca berita →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p id="noResult" class="no-result">
+                Berita tidak ditemukan.
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+
+    <div class="container footer-content">
+
+        <div>
+            <h2>BeritaKita</h2>
+
+            <p>
+                Portal berita digital yang menyajikan
+                informasi terkini dan terpercaya.
+            </p>
+        </div>
+
+        <div>
+            <h3>Menu</h3>
+
+            <a href="index.html">Beranda</a>
+            <a href="kategori.html">Kategori</a>
+            <a href="tentang.html">Tentang Kami</a>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 BeritaKita. All Rights Reserved.
+    </div>
+
+</footer>
+
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
